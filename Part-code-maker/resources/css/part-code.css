@@ -1,0 +1,25 @@
+        /* Compact input fields */
+        .form-control {
+            padding: 4px 8px;
+            font-size: 14px;
+        }
+        label {
+            font-weight: 600;
+            font-size: 13px;
+        }
+        .form-section {
+            margin-bottom: 15px;
+        }
+        /* Highlight Final Part Code */
+        .final-part-code-box {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .final-part-code-box input {
+            font-size: 20px;
+            font-weight: bold;
+            text-align: center;
+            border: 2px solid #007bff;
+            background-color: #f8f9fa;
+            color: #333;
+        }
